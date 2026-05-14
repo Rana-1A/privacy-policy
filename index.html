@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | مذكراتي</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;500;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --main-blue: #42A5F5;
+            --soft-bg: #F8FAFC;
+            --text-dark: #1E293B;
+            --text-light: #64748B;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans Arabic', sans-serif;
+        }
+
+        body {
+            background-color: var(--soft-bg);
+            color: var(--text-dark);
+            line-height: 1.8;
+            padding: 20px;
+        }
+
+        /* زر الترجمة ثابت 100% */
+        .lang-switch {
+            position: fixed;
+            top: 16px;
+            left: 16px;
+            background: var(--white);
+            border: 2px solid var(--main-blue);
+            color: var(--main-blue);
+            padding: 6px 12px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: 800;
+            font-size: 13px;
+            z-index: 9999;
+            transition: 0.25s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .lang-switch:active {
+            transform: scale(0.92);
+        }
+
+        .lang-switch:hover {
+            background: var(--main-blue);
+            color: var(--white);
+        }
+
+        .policy-wrapper {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--white);
+            padding: 50px;
+            border-radius: 32px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .policy-title {
+            font-size: 16px;
+            color: var(--text-light);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .app-logo-text {
+            color: var(--main-blue);
+            font-size: 34px;
+            font-weight: 800;
+        }
+
+        .update-date {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        .section-box {
+            margin-bottom: 40px;
+            padding-left: 20px;
+            border-left: 3px solid #E2E8F0;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: var(--main-blue);
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text-light);
+            text-align: justify;
+        }
+
+        .contact-area {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .contact-area b {
+            color: var(--main-blue);
+            font-size: 18px;
+            display: block;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        body.ar-mode {
+            direction: rtl;
+            text-align: right;
+        }
+
+        body.ar-mode .section-box {
+            padding-left: 0;
+            padding-right: 20px;
+            border-left: none;
+            border-right: 3px solid #E2E8F0;
+        }
+
+        /* ========================= */
+        /* RESPONSIVE FIX (ADDED ONLY) */
+        /* ========================= */
+
+        @media (max-width: 1024px) {
+            .policy-wrapper {
+                max-width: 95%;
+                padding: 35px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+
+            .policy-wrapper {
+                padding: 25px;
+                border-radius: 22px;
+            }
+
+            .app-logo-text {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            .lang-switch {
+                top: 12px;
+                left: 12px;
+                padding: 5px 10px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .policy-wrapper {
+                padding: 18px;
+                margin: 20px auto;
+                border-radius: 18px;
+            }
+
+            header {
+                margin-bottom: 30px;
+            }
+
+            .app-logo-text {
+                font-size: 24px;
+            }
+
+            .policy-title {
+                font-size: 14px;
+            }
+
+            .update-date {
+                font-size: 12px;
+            }
+
+            .section-box {
+                padding-left: 12px;
+                margin-bottom: 25px;
+            }
+
+            h2 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 13px;
+                line-height: 1.7;
+            }
+
+            .contact-area b {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body id="mainBody">
+
+<button class="lang-switch" onclick="changeLanguage()" id="langBtn">AR</button>
+
+<div class="policy-wrapper">
+
+    <header>
+        <div class="policy-title" id="policyTitle">Privacy Policy</div>
+        <div class="app-logo-text" id="appTitle">مذكراتي</div>
+        <div class="update-date" id="updateDate">Last Update: May 2026</div>
+    </header>
+
+    <div class="section-box">
+        <h2 id="h1">1. Introduction</h2>
+        <p id="p1">
+            Privacy is a fundamental right for every user. The "مذكراتي" app is designed to give you a simple, safe, and private experience.
+            We respect your data and we make sure your personal information is always protected while using the app.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h2">2. Data Storage</h2>
+        <p id="p2">
+            All notes, writings, and settings you create inside the app are stored locally on your device only.
+            We do not upload your data to any server, cloud storage, or external database.
+            This means everything you write stays on your phone and is not shared with anyone.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h3">3. Data Collection</h2>
+        <p id="p3">
+            We do not collect any personal data from you.
+            The app does not require registration, login, email, phone number, or any personal identity information.
+            We also do not track your usage, behavior, or activity inside the app.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h4">4. Permissions</h2>
+        <p id="p4">
+            The app only requests the minimum permissions required to function properly.
+            These permissions are used only for saving and reading data locally on your device.
+            We do not access your camera, microphone, contacts, location, or photo gallery at any time.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h5">5. Advertisements</h2>
+        <p id="p5">
+            The "مذكراتي" app does not contain any advertisements.
+            You will not see banners, popups, or any kind of ad content while using the app.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h6">6. Policy Updates</h2>
+        <p id="p6">
+            This privacy policy may be updated from time to time to improve clarity or reflect changes in the app.
+            Any updates will be shown in this page, and users are advised to review it occasionally.
+        </p>
+    </div>
+
+    <div class="section-box">
+        <h2 id="h7">7. Contact</h2>
+        <p id="p7">
+            If you have any questions, you can contact us anytime.
+        </p>
+
+        <div class="contact-area">
+            <span id="contactTxt">Email:</span>
+            <b>k77334006@gmail.com</b>
+        </div>
+    </div>
+
+    <footer id="copyRight">© 2026 مذكراتي</footer>
+</div>
+
+<script>
+let currentLang = "en";
+
+function changeLanguage() {
+    const body = document.getElementById("mainBody");
+    const btn = document.getElementById("langBtn");
+
+    if (currentLang === "en") {
+        currentLang = "ar";
+        body.classList.add("ar-mode");
+        body.dir = "rtl";
+        btn.innerText = "EN";
+
+        document.getElementById("policyTitle").innerText = "سياسة الخصوصية";
+        document.getElementById("appTitle").innerText = "مذكراتي";
+        document.getElementById("updateDate").innerText = "آخر تحديث: مايو 2026";
+
+        document.getElementById("h1").innerText = "1. المقدمة";
+        document.getElementById("p1").innerText =
+        "الخصوصية حق أساسي لكل مستخدم. تم تصميم تطبيق مذكراتي ليمنحك تجربة بسيطة وآمنة وخاصة. نحن نحترم بياناتك ونضمن حمايتها أثناء استخدام التطبيق.";
+
+        document.getElementById("h2").innerText = "2. تخزين البيانات";
+        document.getElementById("p2").innerText =
+        "كل الملاحظات والكتابات والإعدادات التي تنشئها داخل التطبيق يتم تخزينها محليًا على جهازك فقط. لا نقوم برفع بياناتك إلى أي خادم أو سحابة أو قاعدة بيانات خارجية، مما يعني أن كل شيء تكتبه يبقى على هاتفك ولا تتم مشاركته مع أي جهة.";
+
+        document.getElementById("h3").innerText = "3. جمع البيانات";
+        document.getElementById("p3").innerText =
+        "نحن لا نقوم بجمع أي بيانات شخصية منك. التطبيق لا يحتاج إلى تسجيل أو تسجيل دخول أو بريد إلكتروني أو رقم هاتف أو أي معلومات هوية شخصية. كما أننا لا نقوم بتتبع استخدامك أو سلوكك داخل التطبيق.";
+
+        document.getElementById("h4").innerText = "4. الأذونات";
+        document.getElementById("p4").innerText =
+        "التطبيق يطلب فقط أقل الأذونات الضرورية للعمل بشكل صحيح. هذه الأذونات تستخدم فقط لحفظ وقراءة البيانات محليًا على جهازك. نحن لا نصل إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو معرض الصور في أي وقت.";
+
+        document.getElementById("h5").innerText = "5. الإعلانات";
+        document.getElementById("p5").innerText =
+        "تطبيق مذكراتي لا يحتوي على أي إعلانات. لن ترى أي إعلانات أو نوافذ منبثقة أو محتوى إعلاني أثناء استخدام التطبيق.";
+
+        document.getElementById("h6").innerText = "6. تحديثات السياسة";
+        document.getElementById("p6").innerText =
+        "قد يتم تحديث سياسة الخصوصية من وقت لآخر لتحسين الوضوح أو لمواكبة التغييرات في التطبيق. سيتم عرض أي تحديثات في هذه الصفحة، وينصح المستخدم بمراجعتها بشكل دوري.";
+
+        document.getElementById("h7").innerText = "7. التواصل";
+        document.getElementById("p7").innerText =
+        "إذا كان لديك أي أسئلة يمكنك التواصل معنا في أي وقت.";
+
+        document.getElementById("contactTxt").innerText = "البريد الإلكتروني:";
+        document.getElementById("copyRight").innerText = "© 2026 مذكراتي";
+
+    } else {
+        location.reload();
+    }
+}
+</script>
+
+</body>
+</html>
